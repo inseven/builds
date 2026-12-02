@@ -19,7 +19,7 @@ let package = Package(
         .package(url: "https://github.com/inseven/diligence.git", from: "2.0.2"),
         .package(url: "https://github.com/inseven/interact.git", from: "3.10.8"),
         .package(url: "https://github.com/inseven/SelectableCollectionView.git", from: "2.0.6"),
-        .package(url: "https://github.com/swhitty/SwiftDraw.git", from: "0.30.0"),
+        .package(url: "https://github.com/swhitty/SwiftDraw.git", from: "0.31.0"),
 
     ],
     targets: [
